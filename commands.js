@@ -4,6 +4,7 @@ import { num, findParticipant, isAdmin, small, formatDuration } from './utils.js
 const startTime = Date.now()
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms))
 
+//Ceci est le fichier des commandes
 // Vérifications communes aux commandes de groupe.
 // Renvoie les infos du groupe, ou null (après avoir répondu) si une condition échoue.
 async function groupContext({ sock, jid, isGroup, senderIds, reply }) {
